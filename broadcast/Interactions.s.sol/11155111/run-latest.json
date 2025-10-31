@@ -1,0 +1,50 @@
+{
+  "transactions": [
+    {
+      "hash": "0x3a659786f3ef090d5cd536220f447778d91d9ab863036d9265c98a3e5823be9b",
+      "transactionType": "CALL",
+      "contractName": null,
+      "contractAddress": "0x9ddfaca8183c41ad55329bdeed9f6a8d53168b1b",
+      "function": "addConsumer(uint256,address)",
+      "arguments": [
+        "36985457052835683002725067675799200886594056175103287439352923881117389147367",
+        "0x63C8Ecd4FEAc6F74f9153AD7917fC39cf3709f25"
+      ],
+      "transaction": {
+        "from": "0xc35543e2110b2cc09eb6a5a08b6ca2186deb97fa",
+        "to": "0x9ddfaca8183c41ad55329bdeed9f6a8d53168b1b",
+        "gas": "0x9cdb",
+        "value": "0x0",
+        "input": "0xbec4c08c51c506dfdd173d1cbd873a1cdacd8f23307dbd97fa84b976957354acbd8bcce700000000000000000000000063c8ecd4feac6f74f9153ad7917fc39cf3709f25",
+        "nonce": "0xc",
+        "chainId": "0xaa36a7"
+      },
+      "additionalContracts": [],
+      "isFixedGasLimit": false
+    }
+  ],
+  "receipts": [
+    {
+      "status": "0x1",
+      "cumulativeGasUsed": "0x8f650d",
+      "logs": [],
+      "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "type": "0x2",
+      "transactionHash": "0x3a659786f3ef090d5cd536220f447778d91d9ab863036d9265c98a3e5823be9b",
+      "transactionIndex": "0x3b",
+      "blockHash": "0x49354e01e89efef8522827830c241f23770609c72927ec7b6b3f33946adf2941",
+      "blockNumber": "0x916719",
+      "gasUsed": "0x7190",
+      "effectiveGasPrice": "0xf424b",
+      "from": "0xc35543e2110b2cc09eb6a5a08b6ca2186deb97fa",
+      "to": "0x9ddfaca8183c41ad55329bdeed9f6a8d53168b1b",
+      "contractAddress": null
+    }
+  ],
+  "libraries": [],
+  "pending": [],
+  "returns": {},
+  "timestamp": 1761902797093,
+  "chain": 11155111,
+  "commit": "87a01a0"
+}
